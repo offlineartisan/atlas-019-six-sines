@@ -1,10 +1,16 @@
 # atlas-019-six-sines
 
-6-operator free-matrix PM/AM/FM cross-modulation synth
+**Hex operators** · Connect six operators with signed feedback.
+
+![Atlas 019 Hex operators CLAP editor with Index, Cross, Feedback and Ratio controls](docs/screenshot.png)
+
+[More in FM and chiptune](https://github.com/offlineartisan/gedk-atlas#fm-and-chiptune) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [baconpaul/six-sines](https://github.com/baconpaul/six-sines) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — 6-operator free-matrix PM/AM/FM cross-modulation synth
 
 ## Download (Linux & macOS CLAP)
 
